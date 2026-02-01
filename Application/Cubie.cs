@@ -1,4 +1,11 @@
-﻿using System.Numerics;
+﻿/*
+    MIT License
+    Copyright (c) 2026 mathe man
+
+    This source file is licensed under the MIT License.
+    You may use, modify, and distribute it freely.
+*/
+using System.Numerics;
 using Raylib_cs;
 
 namespace Application;
